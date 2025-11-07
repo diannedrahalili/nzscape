@@ -1,2 +1,1 @@
-# nzscape
-New Zealand is a land of breathtaking beauty, where rugged mountains, pristine beaches, and lush forests create endless opportunities for adventure and exploration. Immerse yourself in its vibrant culture, stunning landscapes, and unforgettable experiences.
+New Zealand is a land of breathtaking beauty, where rugged mountains, pristine beaches, and lush forests create endless opportunities for adventure and exploration. NZScape gives you a sneak peek into what you must know before visiting, helping you discover the highlights, and must-see destinations.
